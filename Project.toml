@@ -50,7 +50,7 @@ WGLMakiePrecompilesExt = ["Makie", "WGLMakie"]
 [compat]
 Adapt = "4.4.0"
 Brillouin = "0.5.19"
-CUDA = "5.9.5"
+CUDA = "5.9.5, 6.1"
 ChainRulesCore = "1.26.0"
 CrystalInfoFramework = "0.8, 1, 2"
 DynamicPolynomials = "0.6.0"
